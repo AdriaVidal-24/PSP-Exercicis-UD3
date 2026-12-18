@@ -1,0 +1,3 @@
+Hola, aquest és un fitxer de prova.
+Segona línia del fitxer.
+Tercera i última línia.

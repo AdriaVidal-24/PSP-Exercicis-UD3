@@ -1,0 +1,7 @@
+# Fitxers compilats
+bin/
+*.class
+
+# Proves i exemples de classe que no formen part del lliurament
+ex7-prova/
+comunicacio client servidor TCP/
